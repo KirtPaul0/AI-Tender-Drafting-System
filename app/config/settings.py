@@ -10,9 +10,17 @@ class Settings(BaseSettings):
     APP_NAME: str
     APP_VERSION: str
 
+    # Permanent knowledge base
+    KNOWLEDGE_DIR: str
+
+    # Future user uploads
     UPLOAD_DIR: str
-    VECTOR_DB_DIR: str
+
+    # Generated files
     GENERATED_DIR: str
+
+    # Chroma database
+    VECTOR_DB_DIR: str
 
     LOG_LEVEL: str
 
