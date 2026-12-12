@@ -11,7 +11,6 @@ Why this exists:
 """
 
 import fitz
-import pytesseract
 from PIL import Image
 
 
@@ -24,6 +23,13 @@ class OCRLoader:
         """
         Extract text from a single scanned PDF page using OCR.
         """
+        try:
+            import pytesseract
+        except ImportError as exc:
+            raise ImportError(
+                "pytesseract is required for OCR on scanned PDFs. "
+                "Install it with `pip install pytesseract`."
+            ) from exc
 
         # Render page as a high-resolution image
         pix = page.get_pixmap(dpi=300)

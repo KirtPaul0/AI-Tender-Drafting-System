@@ -14,8 +14,12 @@ __pycache__/
 # Logs
 logs/
 
-# Chroma database
+# Chroma database & local data (knowledge PDFs, OCR cache, vector DB, uploads)
 chroma_db/
+data/knowledge/
+data/generated/
+data/vector_db/
+data/uploads/
 
 # macOS
 .DS_Store

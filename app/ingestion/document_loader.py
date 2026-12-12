@@ -9,7 +9,7 @@ Responsible for:
 
 from pathlib import Path
 
-from app.config.settings import Settings
+from app.config.settings import settings
 from app.utils.logger import get_logger
 
 logger = get_logger(__name__)
@@ -31,7 +31,7 @@ class DocumentLoader:
 
         extension = Path(file_path).suffix.lower()
 
-        if extension in Settings.SUPPORTED_EXTENSIONS:
+        if extension in settings.SUPPORTED_EXTENSIONS:
             logger.info(f"Supported file detected: {file_path}")
             return True
 

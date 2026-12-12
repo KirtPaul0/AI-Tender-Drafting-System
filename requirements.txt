@@ -6,6 +6,7 @@ streamlit
 langchain
 langchain-community
 langchain-core
+langchain-text-splitters
 
 llama-index
 
@@ -33,7 +34,7 @@ pydantic
 
 pydantic-settings
 
-ollama
+google-genai
 
 reportlab
 
